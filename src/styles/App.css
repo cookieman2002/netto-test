@@ -1,10 +1,11 @@
-.input-style{
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-/* justify-content: space-between; */
+.input-style {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* justify-content: space-between; */
 }
-.image-test{
-object-fit: cover;
+
+.image-test {
+    object-fit: cover;
 }
